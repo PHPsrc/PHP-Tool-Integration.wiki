@@ -2,10 +2,19 @@
 
 ## core features
 
+[[Planning - Core - Dynamic tooling/framework support]]
+
+[[Planning - Core - Non-Php indexing]]
 
 ## tooling related
 
 ## code related
+
+[[Planning - Code - Formatter]]
+
+[[Planning - Code - Refactoring]]
+
+[[Planning - Code - Completion]]
 
 ## frameworks
 
