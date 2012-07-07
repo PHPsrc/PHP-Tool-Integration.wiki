@@ -8,6 +8,10 @@
 
 ## tooling related
 
+[[Planning - Tooling - Executing PHP interpreter]]
+
+[[Planning - Tooling - PHPUnit]]
+
 ## code related
 
 [[Planning - Code - Formatter]]
