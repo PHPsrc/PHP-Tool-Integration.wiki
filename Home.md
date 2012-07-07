@@ -1,1 +1,3 @@
-Welcome to the wiki wiki!
+Welcome to PHPSrc Wiki!
+
+[[PDT-Extension-project-list]]
