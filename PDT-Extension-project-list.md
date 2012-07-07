@@ -23,3 +23,4 @@ I've tried to split the list in maintained and unmaintained projects.
 * http://marketplace.eclipse.org/content/drupal-eclipse-pdt/
 * http://code.google.com/p/magento-plugin/
 * http://typo3.org/news/article/dev3-typo3-and-flow3-development-tools-for-eclipse/
+* http://smile-ez-plugin.sourceforge.net/
