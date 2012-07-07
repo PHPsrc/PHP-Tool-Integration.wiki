@@ -1,0 +1,21 @@
+# List of existing PDT extensions. 
+
+I've tried to split the list in maintained and unmaintained projects.
+
+## Maintained
+
+* http://www.phpsrc.org
+* https://github.com/php-maven
+* https://github.com/bitExpert/eclipse-composer
+* http://p2.dubture.com/
+* https://github.com/ganoro/phing-eclipse
+
+## Unmaintained
+
+
+## Unknown
+
+* http://code.google.com/p/smartypdt/
+* http://yiiclipse.maziarz.org/intro
+* http://code.google.com/p/apdt/
+* http://pdt.plugins.e-surf.pl/
