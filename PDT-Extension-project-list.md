@@ -19,3 +19,4 @@ I've tried to split the list in maintained and unmaintained projects.
 * http://yiiclipse.maziarz.org/intro
 * http://code.google.com/p/apdt/
 * http://pdt.plugins.e-surf.pl/
+* http://code.google.com/p/pdtextensions/
