@@ -12,3 +12,6 @@ Example:
     
     $foo = get('Bar');
     $foo->|    <-- will assume \MyVendor\Bar
+
+
+A good proposal should be discussed in a more open audience. Mail to phpdoc author was sent.
