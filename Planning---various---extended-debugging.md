@@ -1,4 +1,4 @@
-* Planning - Various - Extended debugging
+# Planning - Various - Extended debugging
 
 Some frameworks do rewrite the classes. Flow3 and Doctrine create proxy classes. PHP-Maven rewrites the sources from src folder into target folder.
 
