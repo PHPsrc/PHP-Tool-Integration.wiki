@@ -2,7 +2,7 @@
 
 There are currently three repositories we know of:
 * Pear channels (see [[Planning - Tooling - Pear]] too)
-* Packagist
+* Composer/Packagist
 * PHP-Maven
 
 
