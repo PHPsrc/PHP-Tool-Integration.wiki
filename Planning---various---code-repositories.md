@@ -1,7 +1,7 @@
 # Planning - Various - Code repositories
 
 There are currently three repositories we know of:
-* Pear channels
+* Pear channels (see [[Planning - Tooling - Pear]] too)
 * Packagist
 * PHP-Maven
 
