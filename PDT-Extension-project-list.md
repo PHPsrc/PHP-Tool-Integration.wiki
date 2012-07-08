@@ -24,3 +24,40 @@ I've tried to split the list in maintained and unmaintained projects.
 * http://code.google.com/p/magento-plugin/
 * http://typo3.org/news/article/dev3-typo3-and-flow3-development-tools-for-eclipse/
 * http://smile-ez-plugin.sourceforge.net/
+
+## Feature comparison
+
+This list aims to provide an overview what's already implemented in various plugins, mainly to find
+duplicate implementations which could be refactored to a single plugin.
+
+<table>
+    <tr>
+      <th> feature </th> 
+      <th> php-src </th>
+      <th> php-maven </th>    
+      <th> pdt-extensions </th>
+    </tr>
+	
+    <tr>
+        <td>Getter/Setter Generation</td>
+        <td>Yes</td>
+        <td>Yes</td>
+        <td>No</td>
+    </tr>
+	
+    <tr>
+        <td>New class dialog</td>
+        <td>No</td>
+        <td>No</td>
+        <td>Yes</td>
+    </tr>	
+	
+    <tr>
+        <td>PHP-Unit integration</td>
+        <td>Yes</td>
+        <td>Yes</td>
+        <td>No</td>
+    </tr>
+	
+	
+</table>
