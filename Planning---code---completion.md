@@ -1,4 +1,4 @@
-* Planning - Code - Completion
+# Planning - Code - Completion
 
 Code completion should be extendable by registered project types. There may be code completion support for projects themselves. Some projects may build their own registries on top of the eclipse plugins. So there should be a way to declare code completion in php that will be more clever than PHPDoc annotations.
 
