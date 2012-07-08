@@ -26,3 +26,4 @@
 
 [[Planning - Various - New project wizard]]
 
+[[Planning - Various - Extended Debugging]]
