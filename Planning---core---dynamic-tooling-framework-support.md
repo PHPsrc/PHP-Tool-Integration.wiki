@@ -16,3 +16,28 @@ An example implementation of this can be found in the Symfony plugin. It creates
 1. Add elements to the UI
 2. Alter the project configuration upon finishing the wizard.
 
+
+
+*** 
+
+Possible interactions that can be registered:
+
+**UI**
+
+* Customize the default php project creation wizard (An optional page to select features will activate the feature on wizard level right before the project was created itself). The plugin can customize the project before creating it (customize the standard include path etc.), while creating (create standard files and directories) and after creating it (post-processing).
+* Customize the element creation wizards (new php file, new php class)
+* Register extended validators (f.e. to verify PSR-0 php class file layout)
+
+**Listeners**
+
+* Listen for model changes (f.e. listen for new methods in interfaces, listen for annotation changes in php files)
+
+**New element wizards**
+
+* Some frameworks can introduce new element wizards (f.e. new doctrine repository, new doctrine model, new zend controller)
+* Some elements require special treatment (f.e. new php classes with PSR-0 layouts that is followed by many frameworks, zend,doctrine...)
+
+**New actions**
+
+* Some frameworks can register new actions, for example flow3 cli: "clear cache"
+
