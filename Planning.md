@@ -6,6 +6,9 @@
 
 [[Planning - Core - Non-Php indexing]]
 
+[[Planning - Core - Central p2 repository]]
+
+
 ## tooling related
 
 [[Planning - Tooling - Executing PHP interpreter]]
