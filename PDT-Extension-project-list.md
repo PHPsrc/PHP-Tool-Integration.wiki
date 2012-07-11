@@ -36,19 +36,22 @@ duplicate implementations which could be refactored to a single plugin.
       <th> php-src </th>
       <th> php-maven </th>    
       <th> pdt-extensions </th>
+      <th> zend-studio </th>
     </tr>
 	
     <tr>
         <td>Getter/Setter Generation</td>
         <td>Yes</td>
-        <td>Yes</td>
         <td>No</td>
+        <td>Yes</td>
+        <td>Yes</td>
     </tr>
 	
     <tr>
         <td>New class dialog</td>
         <td>No</td>
         <td>No</td>
+        <td>Yes</td>
         <td>Yes</td>
     </tr>	
 	
@@ -57,6 +60,7 @@ duplicate implementations which could be refactored to a single plugin.
         <td>Yes</td>
         <td>Yes</td>
         <td>No</td>
+        <td>Yes</td>
     </tr>
 	
 	
