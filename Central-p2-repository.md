@@ -30,6 +30,7 @@ I'd suggest we try to refactor the categories in a more meaningful manner:
    - Doctrine ORM
 - Toolchains
    - PHPMaven Feature
+   - Composer
    - Phing
 - Tools
    - PHPUnit
