@@ -6,7 +6,7 @@
 
 [[Planning - Core - Non-Php indexing]]
 
-[[Planning - Core - Central p2 repository]]
+[[Central p2 repository]]
 
 
 ## tooling related
