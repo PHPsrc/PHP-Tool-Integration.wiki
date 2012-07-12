@@ -29,6 +29,8 @@
 
 ## frameworks
 
+[[Planning - Frameworks]]
+
 ## various
 
 [[Planning - Various - New project wizard]]
