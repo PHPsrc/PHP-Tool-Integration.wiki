@@ -15,7 +15,7 @@
 
 [[Planning - Tooling - PHPUnit]]
 
-[[Planning - Tooling - Webserver]]
+[[Planning - Tooling - Webserver]] (Responsible: Martin Eisengardt)
 
 [[Planning - Tooling - Pear]]
 
@@ -37,4 +37,4 @@
 
 [[Planning - Various - Extended Debugging]]
 
-[[Planning - Various - Code repositories]]
+[[Planning - Various - Code repositories]] (Responsible: Martin Eisengardt)
