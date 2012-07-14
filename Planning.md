@@ -11,9 +11,11 @@
 
 ## tooling related
 
-[[Planning - Tooling - Executing PHP interpreter]]
+[[Planning - Tooling - Executing PHP interpreter]] (Responsible: Sven Kiera)
 
-[[Planning - Tooling - PHPUnit]]
+[[Planning - Tooling - PHPUnit]] (Responsible: Sven Kiera)
+
+[[Planning - Tooling - PHP_CodeSniffer]] (Responsible: Sven Kiera)
 
 [[Planning - Tooling - Webserver]] (Responsible: Martin Eisengardt)
 
