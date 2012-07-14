@@ -19,7 +19,7 @@
 
 [[Planning - Tooling - Webserver]] (Responsible: Martin Eisengardt)
 
-[[Planning - Tooling - Pear]]
+[[Planning - Tooling - Pear]] (Responsible: Sven Kiera)
 
 ## code related
 
