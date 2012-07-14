@@ -6,7 +6,7 @@
 
 [[Planning - Core - Non-Php indexing]]
 
-[[Central p2 repository]]
+[[Central p2 repository]] (Responsible: Sven Kiera)
 
 
 ## tooling related
