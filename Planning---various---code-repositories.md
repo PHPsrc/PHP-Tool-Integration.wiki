@@ -61,8 +61,13 @@ Sample to find by tags
 
 The method getProvider returns a provider that will include results from all other providers that are added through extensions and windows-preferences. Plugins are able to register new provider factories through extensions. Provider factories are identified thorugh an unique string (see above the string "PEAR"). As a parameter for creating the provider a simple string is given. The string is not validated by the core plugin. However most of the time it may be a simple uri but the plugin realizing the repository is able to put any other content into the string.
 
+
 Through extensions the plugin registers
+
 1. A new wizard
+
 2. An edit wizard
+
 3. A delete action (for additional processing if the repository is removed by the user)
+
 4. UI actions for repositories, modules, versions (f.e. flushing local caches, manage remote repositories)
