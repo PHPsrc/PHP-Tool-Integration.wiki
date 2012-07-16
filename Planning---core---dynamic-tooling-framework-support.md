@@ -41,3 +41,6 @@ Possible interactions that can be registered:
 
 * Some frameworks can register new actions, for example flow3 cli: "clear cache"
 
+
+
+Discussion ís available at [https://bugs.eclipse.org/bugs/show_bug.cgi?id=315031](https://bugs.eclipse.org/bugs/show_bug.cgi?id=315031)
