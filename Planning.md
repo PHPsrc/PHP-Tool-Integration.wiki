@@ -2,7 +2,7 @@
 
 ## core features
 
-[[Planning - Core - Dynamic tooling/framework support]]
+[[Planning - Core - Dynamic tooling/framework support]] (Responsible: Jacek Pospychała / Robert Gründler)
 
 [[Planning - Core - Non-Php indexing]]
 
