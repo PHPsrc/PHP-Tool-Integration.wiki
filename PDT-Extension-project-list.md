@@ -9,6 +9,7 @@ I've tried to split the list in maintained and unmaintained projects.
 * https://github.com/bitExpert/eclipse-composer
 * http://p2.dubture.com/
 * https://github.com/ganoro/phing-eclipse
+* http://piece-framework.com/projects/makegood
 
 ## Unmaintained
 
