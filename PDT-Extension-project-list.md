@@ -38,6 +38,7 @@ duplicate implementations which could be refactored to a single plugin.
       <th> php-maven </th>    
       <th> pdt-extensions </th>
       <th> zend-studio </th>
+      <th> MakeGood </th>
     </tr>
 	
     <tr>
@@ -46,6 +47,7 @@ duplicate implementations which could be refactored to a single plugin.
         <td>No</td>
         <td>Yes</td>
         <td>Yes</td>
+        <td> No </td>
     </tr>
 	
     <tr>
@@ -54,6 +56,7 @@ duplicate implementations which could be refactored to a single plugin.
         <td>No</td>
         <td>Yes</td>
         <td>Yes</td>
+        <td>No</td>
     </tr>	
 	
     <tr>
@@ -61,6 +64,7 @@ duplicate implementations which could be refactored to a single plugin.
         <td>Yes</td>
         <td>Yes</td>
         <td>No</td>
+        <td>Yes</td>
         <td>Yes</td>
     </tr>
 	
