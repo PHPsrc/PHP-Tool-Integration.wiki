@@ -7,6 +7,8 @@ Something like "this is a zend project" or "this project uses smarty templates".
 
 The second phase should be to provide API and identfy how a community plugin can customize the project. For example smarty-pdt simply installs additional validators and registers with "tpl" file types. There may be additional tools that will be installed, for example code creation for "smarty template functions" etc.
 
+--> facets support was added to pdt. Frameworks and extensions on project base should result in plugins that provide additional facets. Those facets can be activated and deactivated per project.
+
 
 
 ***
