@@ -5,7 +5,7 @@ To install the PHP\_CodeSniffer Plugin follow these steps:
 
 ​1. From the menu bar select **Help** -\> **Install New Software …**
 
-![][]
+![][0]
 
 ​2. Click the **Add Site…** button.
 
@@ -36,10 +36,10 @@ Integration** category. Expand it and select your desired feature. Click
 
 ![][6]
 
-  []: install_new_software.gif
-  [1]: install_dialog.gif
-  [2]: add_update_site_url.gif
-  [3]: select_features.gif
-  [4]: review_feature.gif
-  [5]: accept_license.gif
-  [6]: restart_eclipse.gif
+  [0]: images/core/install_new_software.gif
+  [1]: images/core/install_dialog.gif
+  [2]: images/core/add_update_site_url.gif
+  [3]: images/core/select_features.gif
+  [4]: images/core/review_feature.gif
+  [5]: images/core/accept_license.gif
+  [6]: images/core/restart_eclipse.gif
