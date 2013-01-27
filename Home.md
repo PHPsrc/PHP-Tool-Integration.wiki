@@ -6,7 +6,6 @@ Documentation
 
 -   [[Licence]]
 -   [[Installation]]
--   [[Development]]
 
 Update Sites
 ------------
