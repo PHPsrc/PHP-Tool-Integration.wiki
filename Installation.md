@@ -1,7 +1,7 @@
 Installation
 ============
 
-To install the PHP\_CodeSniffer Plugin follow these steps:
+To install the PHP Tool Integraion Plugins follow these steps:
 
 ​1. From the menu bar select **Help** -\> **Install New Software …**
 
