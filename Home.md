@@ -4,7 +4,7 @@ PHP Tool Integration (PTI)
 Documentation
 -------------
 
--   [[Licence]]
+-   [[License]]
 -   [[Installation]]
 
 Update Sites
