@@ -1,3 +1,5 @@
+> [Wiki](Home) ▸ [[License]]
+
 h1. Licence
 
 h2. Software
