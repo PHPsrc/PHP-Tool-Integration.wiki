@@ -1,4 +1,4 @@
-> [Wiki](Home) ▸ [[License]]
+> [Wiki](Home) ▸ **License**
 
 h1. Licence
 
