@@ -1,3 +1,5 @@
+> [Wiki](Home) ▸ [[Tools]] ▸ [[PHP_CodeSniffer]] ▸ **HowTo change the PHP CodeSniffer marker icon** 
+
 HowTo change the PHP CodeSniffer marker icon
 ============================================
 
