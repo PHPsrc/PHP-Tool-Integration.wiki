@@ -7,7 +7,7 @@ To configure PHP CodeSniffer follow these steps:
 
 1\. From the menu bar select **Window** -&gt; **Preferences**
 
-![]
+![][0]
 
 2\. From the tree view of **Preferences** page select **PHP Tools** -&gt;
 **PHP CodeSniffer**. On this page you can configure PHP CodeSniffer.
@@ -52,12 +52,12 @@ Generic.Files.LineLengthSniff).
 
 ![][8]
 
-  []: window_preferences.gif
-  [1]: php_codesniffer_preferences.gif
-  [2]: preferences_pti_tools_php_executable.gif
-  [3]: preferences_pti_tools_pear_library.gif
-  [4]: preferences_pti_tools_debug.gif
-  [5]: preferences_codesniffer_standards.gif
-  [6]: preferences_codesniffer_standard_tab_width.gif
-  [7]: preferences_codesniffer_ignore_directories_and_files.gif
-  [8]: preferences_codesniffer_ignore_sniffs.gif
+  [0]: images/php_codesniffer/window_preferences.gif
+  [1]: images/php_codesniffer/php_codesniffer_preferences.gif
+  [2]: images/php_codesniffer/preferences_pti_tools_php_executable.gif
+  [3]: images/php_codesniffer/preferences_pti_tools_pear_library.gif
+  [4]: images/php_codesniffer/preferences_pti_tools_debug.gif
+  [5]: images/php_codesniffer/preferences_codesniffer_standards.gif
+  [6]: images/php_codesniffer/preferences_codesniffer_standard_tab_width.gif
+  [7]: images/php_codesniffer/preferences_codesniffer_ignore_directories_and_files.gif
+  [8]: images/php_codesniffer/preferences_codesniffer_ignore_sniffs.gif
