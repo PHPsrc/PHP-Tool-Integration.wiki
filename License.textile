@@ -1,7 +1,5 @@
 > [Wiki](Home) ▸ **License**
 
-h1. Licence
-
 h2. Software
 
 This software is published under the "Eclipse Public License":http://opensource.org/licenses/EPL-1.0.
