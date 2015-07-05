@@ -1,10 +1,13 @@
 > [Wiki](Home) ▸ **License**
 
-h2. Software
+License
+=======
+
+## Software
 
 This software is published under the "Eclipse Public License":http://opensource.org/licenses/EPL-1.0.
 
-h2. Third Party Software
+## Third Party Software
 
 <pre>
 FOR THIRD PARTY COMPONENTS THAT MAY BE INCLUDED IN THE SOFTWARE:
@@ -16,6 +19,6 @@ of the Third Party Software. Please contact the distribution vendor for specific
 support.
 </pre>
 
-h2. Logo Elephant
+## Logo Elephant
 
 Copyright of the logo elephant belongs to "Everaldo Coelho":http://www.iconlet.com/info/9777_phppg_128x128.
