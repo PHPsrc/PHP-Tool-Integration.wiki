@@ -20,10 +20,10 @@ add your own.
 ## Documentation
 
 * [Configuration](PHP_CodeSniffer-Configuration)
-* [HowTo Validate files manually]
-* [HowTo Validate files automatically]
-* [HowTo Ignore one or more sniffs]
-* [HowTo Change the PHP_CodeSniffer marker icon]
+* [HowTo Validate files manually](PHP_CodeSniffer-HowTo-Validate-files-manually)
+* [HowTo Validate files automatically](PHP_CodeSniffer-HowTo-Validate-files-automatically)
+* [HowTo Ignore one or more sniffs](PHP_CodeSniffer-HowTo-Ignore-one-or-more-sniffs)
+* [HowTo Change the PHP_CodeSniffer marker icon](PHP_CodeSniffer-HowTo-Change-the-PHP_CodeSniffer-marker-icon)
 
 
 
