@@ -17,7 +17,13 @@ add your own.
 * Ignore directories and files
 * Ignore individual sniffs
 
-## Configuration
+## Documentation
+
+* [Configuration](PHP_CodeSniffer-Configuration)
+* [HowTo Validate files manually]
+* [HowTo Validate files automatically]
+* [HowTo Ignore one or more sniffs]
+* [HowTo Change the PHP_CodeSniffer marker icon]
 
 
 
